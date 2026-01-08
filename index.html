@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furtuoso Tech Memory - Serviços</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="img/logo.jfif" alt="Logo da Furtuoso Tech Memory" class="logo">
+        </div>
+        <h1>Furtuoso Tech Memory</h1>
+        <p>Soluções em Tecnologia, Design e Educação Musical</p>
+    </header>
+
+    <div class="container">
+        <h2 style="margin-bottom: 10px; color: var(--primary-color);">Nossos Serviços</h2>
+        <p>Selecione os serviços desejados e finalize seu pedido pelo WhatsApp.</p>
+
+        <div id="services-list" class="services-grid"></div>
+    </div>
+
+    <div id="cart-modal" class="cart-float">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart icon-cart"></i>Seu Pedido</h3>
+            <span id="cart-count">0 Item</span>
+        </div>
+
+        <div id="cart-items-container" class="cart-item"></div>
+
+        <div class="cart-footer">
+            <span class="total-price">
+                Total:
+                <span id="cart-total">R$ 0,00</span>
+            </span>
+
+            <button onclick="checkoutWhatsApp()" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Enviar Pedido
+            </button>
+        </div>
+    </div>
+ <script src="js/main.js"></script>
+</body>
+</html>
